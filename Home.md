@@ -1,5 +1,9 @@
 Welcome to the Fabla2 wiki!
 
+Note that this page (just like all wikis..?) is outdated now. See the Fabla2 issues and 
+http://openavproductions.com/fabla2 for updates!
+___
+
 You probably want to look at http://openavproductions.com/fabla2.
 If you are actually here to discuss Fabla 2.0, then you're in the right place!
 
@@ -11,11 +15,11 @@ If you are actually here to discuss Fabla 2.0, then you're in the right place!
 # Progress reports
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
-- :ballot_box_with_check: Easy preview and load of samples
-- :ballot_box_with_check: Sample loading pane for browsing samples
-  - :white_medium_small_square: Parent folder button 
-  - :white_medium_small_square: Preset directories
-  - :white_medium_small_square: Last used auto-opens
+- :white_check_mark: Easy preview and load of samples (plays on click in SOFD)
+- :white_check_mark: Sample loading pane for browsing samples
+  - :white_check_mark: Parent folder button (SOFD used)
+  - :white_check_mark: Preset saving / loading
+  - :white_check_mark: Last used auto-opens
 - :white_check_mark: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
